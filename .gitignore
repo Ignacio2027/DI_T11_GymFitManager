@@ -1,3 +1,10 @@
+.idea/
+target/
+*.jks
+*.keystore
+*.p12
+*.exe
+*.deb
 target/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
