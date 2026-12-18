@@ -1,0 +1,19 @@
+﻿LICENCIA DE USO DE GYMFIT MANAGER
+Version 1.0
+
+Copyright (c) 2026 GymFit. Todos los derechos reservados.
+
+1. CONCESION DE LICENCIA
+GymFit concede al usuario una licencia no exclusiva e intransferible para instalar y utilizar GymFit Manager en los equipos de recepcion de los centros de la cadena GymFit.
+
+2. RESTRICCIONES
+No esta permitido copiar, modificar, descompilar ni redistribuir el programa fuera de los centros GymFit sin autorizacion por escrito.
+
+3. DATOS PERSONALES
+La aplicacion gestiona datos de los socios. El usuario se compromete a tratarlos conforme al Reglamento General de Proteccion de Datos (RGPD) y a la normativa vigente.
+
+4. AUSENCIA DE GARANTIA
+El programa se entrega "tal cual", sin garantia de ningun tipo. GymFit no sera responsable de los danos derivados de su uso.
+
+5. ACEPTACION
+Al continuar con la instalacion, el usuario declara haber leido y aceptado las condiciones de esta licencia.
